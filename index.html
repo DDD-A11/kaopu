@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="靠谱是一款吉他曲谱与演出工具。写歌词和和弦，搜索曲库，查指法，带着歌单上台。" />
+  <meta name="theme-color" content="#fbfaf7" />
+  <title>靠谱 · 吉他曲谱与演出</title>
+  <script type="module" crossorigin src="./index-JSu721I0.js"></script>
+  <link rel="stylesheet" crossorigin href="./index-Cg3AU01B.css">
+</head>
+<body>
+  <a class="skip" href="#main">跳至正文</a>
+  <header class="site-header wrap">
+    <a class="wordmark" href="./">
+      <span class="brand-emblem" aria-hidden="true"><img src="./kaopu-logo.png" alt="" width="1024" height="1024" /></span>
+      <span>靠谱</span>
+    </a>
+    <nav aria-label="网站导航"><a href="#features">功能目录</a><a href="#stage">演出演示</a><a href="#download">iOS 下载</a></nav>
+  </header>
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">为吉他弹唱与驻唱设计</p>
+        <h1 id="hero-title">写下和弦，<br />带着歌上台。</h1>
+        <p class="lead">把歌词、和弦和今晚的歌单放在一起。</p>
+        <div class="hero-actions">
+          <a class="action primary" href="#features">浏览全部功能</a>
+          <a class="action outline" href="#film">观看短片</a>
+        </div>
+      </div>
+      <figure class="phone-figure" data-demo-name="手机读谱" data-autoplay>
+        <div class="device-frame device-frame--phone">
+          <div class="device-screen">
+            <img id="phone-demo" src="./phone-demo-poster.png" data-animation="./phone-demo.gif" width="780" height="1456" alt="靠谱手机竖屏的实际操作。从曲库打开一首歌，进入全屏，再向下看谱。" fetchpriority="high" />
+          </div>
+        </div>
+        <figcaption class="demo-caption"><span>手机竖屏读谱</span><button class="demo-control" type="button" aria-controls="phone-demo" hidden>播放演示</button></figcaption>
+        <p class="demo-status" role="status" hidden></p>
+      </figure>
+    </section>
+
+    <section class="product-film wrap" id="film" aria-labelledby="film-title">
+      <div class="product-film-heading">
+        <h2 id="film-title">功能短片</h2>
+        <button class="action outline product-film-sound" type="button" aria-controls="film-player" hidden>打开声音</button>
+      </div>
+      <div class="product-film-media">
+        <video class="product-film-player" id="film-player" controls muted playsinline preload="none" width="1920" height="1080" poster="./product-film-poster.jpg?v=30s" aria-labelledby="film-title">
+          <source src="./product-film.mp4?v=30s" type="video/mp4" />
+          <a href="./product-film.mp4?v=30s">查看靠谱产品短片</a>
+        </video>
+        <button class="action primary product-film-play" type="button" aria-controls="film-player" hidden>播放短片</button>
+      </div>
+    </section>
+
+    <section class="catalog" id="features" aria-labelledby="catalog-title">
+      <div class="wrap catalog-inner">
+        <h2 id="catalog-title" class="visually-hidden">功能目录</h2>
+        <nav aria-label="功能目录">
+          <a href="#chords">和弦工具</a>
+          <a href="#writing">文字写谱</a>
+          <a href="#stage">演出管理</a>
+          <a href="#import">文件导入</a>
+          <a href="#library">整理与搜索</a>
+          <a href="#reading">舞台读谱</a>
+          <a href="#export">导出与备份</a>
+          <a href="#local">本机与主题</a>
+        </nav>
+      </div>
+    </section>
+
+    <section class="exhibit wrap" id="chords" aria-labelledby="chords-title">
+      <div class="chapter-copy">
+        <p class="eyebrow">和弦工具</p><h2 id="chords-title">自研本地和弦引擎</h2>
+        <p>打开和弦工具后，<strong>断网也能查按法和反查和弦</strong>。两项查询都在设备上完成。</p>
+        <p>输入和弦名，按编号切换常用把位，也能试听。手上已有一个按法，就在木纹指板上点出弦和品位，找回和弦名。</p>
+        <details class="feature-details">
+          <summary>功能详情</summary>
+          <dl class="capabilities">
+            <div><dt>木纹指板反查</dt><dd>以标准调弦在六根弦上选择空弦、静音或品位，找可能的和弦名。可查看至 24 品，也可尝试无根音读法。</dd></div>
+            <div><dt>拨弦试听</dt><dd>听选中的和弦按法或指板音符。下方按钮可试听网页里的 C 和弦示例。</dd></div>
+          </dl>
+        </details>
+        <button class="action outline chord-play" type="button" hidden>试听 C 和弦</button>
+        <p class="chord-status" role="status" hidden></p>
+      </div>
+      <figure class="media-figure tablet-figure" data-demo-name="查和弦" data-autoplay>
+        <div class="device-frame device-frame--tablet">
+          <div class="device-screen">
+            <img id="chord-demo" src="./chord-demo-poster.png" data-animation="./chord-demo.gif" width="960" height="720" alt="实际 App 演示：输入 Am 查指法，切换把位，再点指板反查为 Am。" loading="lazy" />
+          </div>
+        </div>
+        <figcaption class="demo-caption"><span>从和弦名称查指法，再从指板找回名称</span><button class="demo-control" type="button" aria-controls="chord-demo" hidden>播放演示</button></figcaption>
+        <p class="demo-status" role="status" hidden></p>
+      </figure>
+    </section>
+
+    <section class="exhibit reverse wrap" id="writing" aria-labelledby="writing-title">
+      <div class="chapter-copy">
+        <p class="eyebrow">文字写谱</p><h2 id="writing-title">和弦就写在歌词上方。</h2>
+        <p>把和弦写在歌词上一行，用空格对齐。写完保存，就是一份能直接读的谱。</p>
+        <details class="feature-details">
+          <summary>功能详情</summary>
+          <dl class="capabilities">
+            <div><dt>曲谱资料</dt><dd>记录歌名、歌手、原调、变调夹、BPM、拍号、风格和难度。</dd></div>
+            <div><dt>编辑保护</dt><dd>支持撤销、重做、手动保存和未保存提示。保存遇到问题时可保留内容并重试。</dd></div>
+            <div><dt>已有曲谱</dt><dd>修改旧文字段落时，六线谱、图片、PDF 和已有批注可随原稿保留。</dd></div>
+          </dl>
+        </details>
+      </div>
+      <figure class="media-figure tablet-figure" data-demo-name="写谱" data-autoplay>
+        <div class="device-frame device-frame--tablet">
+          <div class="device-screen">
+            <img id="writing-demo" src="./writing-demo-poster.png" data-animation="./writing-demo.gif" width="896" height="550" alt="真实文字谱操作。输入歌名，把和弦写在歌词上方，再保存曲谱。" loading="lazy" />
+          </div>
+        </div>
+        <figcaption class="demo-caption"><span>写和弦、写歌词、保存</span><button class="demo-control" type="button" aria-controls="writing-demo" hidden>播放演示</button></figcaption>
+        <p class="demo-status" role="status" hidden></p>
+      </figure>
+    </section>
+
+    <section class="exhibit wrap" id="stage" aria-labelledby="stage-title">
+      <div class="chapter-copy">
+        <p class="eyebrow">演出管理</p><h2 id="stage-title">唱完一首，打个勾。</h2>
+        <p>唱完点「标记已唱」，歌单会打勾并显示本场演唱次数。没唱过的歌一眼就能看到。</p>
+        <details class="feature-details">
+          <summary>功能详情</summary>
+          <dl class="capabilities">
+            <div><dt>场地与歌单</dt><dd>房间可改名，解散后歌单与历史可查看。可添加无谱歌曲或关联曲谱，调整顺序、移除和更换关联。</dd></div>
+            <div><dt>本场记录</dt><dd>手动开始和结束。重复演唱前可确认，标错可以逐条撤销；跨午夜继续同一场演出。</dd></div>
+            <div><dt>演出历史</dt><dd>结束后回看本场歌单和演唱记录。下一场沿用固定歌单，重新开始计数。</dd></div>
+          </dl>
+        </details>
+      </div>
+      <figure class="media-figure tablet-figure" data-demo-name="演出" data-autoplay>
+        <div class="device-frame device-frame--tablet">
+          <div class="device-screen">
+            <img id="stage-setlist-demo" src="./stage-setlist-demo-poster.png" data-animation="./stage-setlist-demo.gif" width="960" height="720" alt="浏览真实演出歌单并点「标记已唱」。这首歌打勾并显示已唱 1 次，另一首仍是本场未唱。" loading="lazy" />
+          </div>
+        </div>
+        <figcaption class="demo-caption"><span>点「标记已唱」，歌单打勾</span><button class="demo-control" type="button" aria-controls="stage-setlist-demo" hidden>播放演示</button></figcaption>
+        <p class="demo-status" role="status" hidden></p>
+      </figure>
+    </section>
+
+    <section class="exhibit reverse wrap" id="import" aria-labelledby="import-title">
+      <div class="chapter-copy">
+        <p class="eyebrow">文件导入</p><h2 id="import-title">把已有的谱带进来。</h2>
+        <p>从本机选文件，先看预览，再生成新草稿保存。支持 TXT、ChordPro、JPG、PNG、PDF、Guitar Pro 和专用 JSON 曲谱包。</p>
+        <details class="feature-details">
+          <summary>功能详情</summary>
+          <dl class="capabilities">
+            <div><dt>图片与 PDF</dt><dd>保留原页版式，支持缩放；PDF 可以逐页查看。曲谱包里已有的批注可随原稿显示。</dd></div>
+            <div><dt>六线谱与五线谱</dt><dd>已验证 Guitar Pro 7 的六弦吉他单轨、单声部导入。导入前显示转换说明，读谱时可调整缩放、弦间距与每行小节数。</dd></div>
+            <div><dt>分段练习</dt><dd>节奏完整的六线谱支持播放、暂停、停止、进度跳转、变速与小节循环。</dd></div>
+          </dl>
+        </details>
+      </div>
+      <figure class="media-figure tablet-figure" data-demo-name="文件导入" data-autoplay>
+        <div class="device-frame device-frame--tablet">
+          <div class="device-screen">
+            <img id="import-demo" src="./feature-tab-landscape.png" data-animation="./import-demo.gif" width="1300" height="975" alt="实际文件导入演示。选择 Guitar Pro 文件和吉他轨，保存并打开五线谱和六线谱。" loading="lazy" />
+          </div>
+        </div>
+        <figcaption class="demo-caption"><span>选文件、预览、保存读谱</span><button class="demo-control" type="button" aria-controls="import-demo" hidden>播放演示</button></figcaption>
+        <p class="demo-status" role="status" hidden></p>
+      </figure>
+    </section>
+
+    <section class="exhibit wrap" id="library" aria-labelledby="library-title">
+      <div class="chapter-copy">
+        <p class="eyebrow">整理与搜索</p><h2 id="library-title">歌多了，也找得到。</h2>
+        <p>按歌名、歌词或和弦走向搜谱。常弹的谱可以收藏，再按场合归类。</p>
+        <details class="feature-details">
+          <summary>功能详情</summary>
+          <dl class="capabilities">
+            <div><dt>个人曲库</dt><dd>用收藏、文件夹和多个个人标签整理，按阅读、编辑保存或演唱回看最近使用。</dd></div>
+            <div><dt>搜索与筛选</dt><dd>搜歌名、歌手或正文，结合谱型、标签、文件夹、风格、原调、难度和使用类型筛选。支持按名称、时间和使用频率等排序，按 / 可聚焦搜索。</dd></div>
+            <div><dt>和弦进行</dt><dd>可以精确匹配原顺序，也可查找移调后走向相同的文字谱。结果显示匹配片段、位置和半音差。</dd></div>
+          </dl>
+        </details>
+      </div>
+      <figure class="media-figure tablet-figure" data-demo-name="曲库搜索" data-autoplay>
+        <div class="device-frame device-frame--tablet">
+          <div class="device-screen">
+            <img id="library-demo" src="./library-demo-poster.png" data-animation="./library-demo.gif" width="890" height="520" alt="真实曲库搜索操作。输入关键词，曲库显示匹配的原创曲谱。" loading="lazy" />
+          </div>
+        </div>
+        <figcaption class="demo-caption"><span>输入关键词，筛出曲谱</span><button class="demo-control" type="button" aria-controls="library-demo" hidden>播放演示</button></figcaption>
+        <p class="demo-status" role="status" hidden></p>
+      </figure>
+    </section>
+
+    <section class="exhibit reverse wrap" id="reading" aria-labelledby="reading-title">
+      <div class="chapter-copy">
+        <p class="eyebrow">舞台读谱</p><h2 id="reading-title">看谱，跟上自己的节奏。</h2>
+        <p>打开全屏，调大字号，让曲谱按合适的速度滚动。文字谱可以升调、降调或恢复原调。</p>
+        <details class="feature-details">
+          <summary>功能详情</summary>
+          <dl class="capabilities">
+            <div><dt>调与指法</dt><dd>显示原调、指法调和变调夹下的实际调。点击谱面和弦即可查看指法。</dd></div>
+            <div><dt>翻页与定位</dt><dd>带段落标题的谱可跳段，用上下方向键或 PageUp、PageDown 翻页。支持的浏览器可开启屏幕常亮。</dd></div>
+            <div><dt>阅读偏好</dt><dd>可保存字号、歌词与和弦颜色、行距和页边距。支持的旧谱还可调字体、段距、和弦间距及宽屏双栏。</dd></div>
+          </dl>
+        </details>
+      </div>
+      <figure class="media-figure tablet-figure">
+        <div class="device-frame device-frame--tablet">
+          <div class="device-screen">
+            <img src="./ipad-performance.png" width="2360" height="1640" alt="实际全屏读谱界面，显示原调、指法调、实际调、变调夹和自动滚动。" loading="lazy" />
+          </div>
+        </div>
+        <figcaption>实际 App 界面 · 全屏读谱</figcaption>
+      </figure>
+    </section>
+
+    <section class="exhibit wrap" id="export" aria-labelledby="export-title">
+      <div class="chapter-copy">
+        <p class="eyebrow">导出与备份</p><h2 id="export-title">带走一份能打印的谱。</h2>
+        <p>按曲谱类型导出 PDF、PNG、JPG、TXT 或专用 JSON。已有的 ChordPro 文字谱也保留格式导出。</p>
+        <details class="feature-details">
+          <summary>功能详情</summary>
+          <dl class="capabilities">
+            <div><dt>打印和图片</dt><dd>调整字号、间距、边距和清晰度，逐页检查 A4 排版，保留已有批注的外观。图片可下载单页或将多页打包成 ZIP。</dd></div>
+            <div><dt>备份与转移</dt><dd>JSON 曲谱包保留一份谱的结构、附件与已有批注，可导入成独立副本。个人收藏、标签与演出历史留在本机。</dd></div>
+          </dl>
+        </details>
+      </div>
+      <figure class="media-figure"><div class="print-mat"><div class="print-sheet" aria-label="A4 曲谱排版示例"><span>A4 曲谱排版示例</span><p class="print-title">把晚风写成歌</p><div class="print-score"><b>C　　　　 G</b><p>路灯亮了，晚风落在琴弦上</p><b>Am　　　　F</b><p>把没说完的话，唱成下一行</p></div></div></div><figcaption>打印版式示意 · 支持逐页预览、调整和导出</figcaption></figure>
+    </section>
+
+    <section class="local wrap" id="local" aria-labelledby="local-title">
+      <div class="chapter-copy"><p class="eyebrow">本机与主题</p><h2 id="local-title">按习惯阅读，资料在本机。</h2></div>
+      <dl class="capabilities">
+        <div><dt>明暗主题</dt><dd>浅色、深色或跟随系统。阅读排版偏好可单独保存。</dd></div>
+        <div><dt>本机资料</dt><dd>本机模式无需邮箱账号。曲谱、附件、收藏、标签、歌单和演出记录保存在当前浏览器。可设本机昵称，用于之后登记的演唱。</dd></div>
+        </dl>
+    </section>
+    <section class="download wrap" id="download" aria-labelledby="download-title">
+      <h2 id="download-title">iOS 下载</h2>
+      <p>暂未开放</p>
+    </section>
+  </main>
+  <footer class="footer wrap"><span>靠谱</span><a href="#main">回到顶部</a></footer>
+</body>
+</html>
