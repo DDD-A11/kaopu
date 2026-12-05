@@ -1,0 +1,49 @@
+name: Publish Kaopu showcase
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - index.html
+      - index-*.css
+      - index-*.js
+      - "*.png"
+      - "*.jpg"
+      - "*.gif"
+      - product-film.mp4
+      - product-film.part-*
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: kaopu-pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - name: Assemble the showcase files
+        run: |
+          mkdir site
+          cp -- index.html index-*.css index-*.js *.png *.jpg *.gif site/
+          touch site/.nojekyll
+          if [ -f product-film.mp4 ]; then
+            cp product-film.mp4 site/product-film.mp4
+          else
+            cat product-film.part-?? > site/product-film.mp4
+          fi
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: publish
+        uses: actions/deploy-pages@v5
